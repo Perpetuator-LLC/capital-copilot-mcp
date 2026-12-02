@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "capital-copilot": {
+      "url": "https://api.capitalcopilot.io/claude"
+    }
+  }
+}

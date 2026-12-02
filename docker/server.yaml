@@ -1,0 +1,20 @@
+# Format: https://github.com/docker/mcp-registry/blob/main/CONTRIBUTING.md (Adding a Remote MCP Server)
+# Submit as servers/capital-copilot/{server.yaml, tools.json, readme.md} in docker/mcp-registry.
+name: capital-copilot
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - investing
+    - research
+    - remote
+about:
+  title: Capital Copilot
+  description: Research stocks, track your portfolio and watchlists, build market dashboards and follow the news with your own Capital Copilot data. Education, not investment advice.
+  icon: https://raw.githubusercontent.com/Perpetuator-LLC/capital-copilot-mcp/main/assets/logo-400.png
+remote:
+  transport_type: streamable-http
+  url: https://api.capitalcopilot.io/claude

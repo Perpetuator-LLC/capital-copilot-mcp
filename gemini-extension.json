@@ -1,0 +1,11 @@
+{
+  "name": "capital-copilot",
+  "version": "1.0.0",
+  "description": "Research stocks, track your portfolio and watchlists, build market dashboards and follow the news with your own Capital Copilot data. Education, not investment advice.",
+  "mcpServers": {
+    "capital-copilot": {
+      "httpUrl": "https://api.capitalcopilot.io/claude"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

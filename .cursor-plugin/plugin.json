@@ -1,0 +1,12 @@
+{
+  "name": "capital-copilot",
+  "displayName": "Capital Copilot",
+  "version": "1.0.0",
+  "description": "Research stocks, track your portfolio and watchlists, build market dashboards and follow the news with your own Capital Copilot data. Education, not investment advice.",
+  "author": { "name": "Perpetuator LLC" },
+  "homepage": "https://capitalcopilot.io/use-with-ai",
+  "repository": "https://github.com/Perpetuator-LLC/capital-copilot-mcp",
+  "license": "MIT",
+  "keywords": ["finance", "stocks", "portfolio", "watchlist", "research", "mcp"],
+  "logo": "assets/logo-400.png"
+}

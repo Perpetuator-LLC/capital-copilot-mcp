@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.capitalcopilot/capital-copilot",
+  "title": "Capital Copilot",
+  "description": "Research stocks, track your portfolio and watchlists, build market dashboards and follow the news with your own Capital Copilot data. Education, not investment advice.",
+  "repository": {
+    "url": "https://github.com/Perpetuator-LLC/capital-copilot-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.capitalcopilot.io/claude"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "capital-copilot": {
+      "url": "https://api.capitalcopilot.io/claude",
+      "type": "streamableHttp",
+      "disabled": false
+    }
+  }
+}

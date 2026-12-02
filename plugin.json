@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "capital-copilot",
+  "displayName": "Capital Copilot",
+  "description": "Research stocks, track your portfolio and watchlists, build market dashboards and follow the news with your own Capital Copilot data. Education, not investment advice.",
+  "version": "1.0.0",
+  "logo": "assets/logo-400.png",
+  "author": { "name": "Perpetuator LLC" },
+  "homepage": "https://capitalcopilot.io/use-with-ai",
+  "repository": "https://github.com/Perpetuator-LLC/capital-copilot-mcp",
+  "license": "MIT",
+  "keywords": ["finance", "stocks", "portfolio", "research"],
+  "suggestedPrompts": [
+    "Is MSFT expensive right now? Show its valuation and fundamentals.",
+    "What's on my Value watchlist, and which names look cheapest right now?",
+    "What's new today on the companies in my Value watchlist?"
+  ]
+}

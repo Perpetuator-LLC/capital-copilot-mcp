@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "capital-copilot": {
+      "type": "http",
+      "url": "https://api.capitalcopilot.io/claude"
+    }
+  }
+}
