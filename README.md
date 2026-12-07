@@ -100,7 +100,7 @@ Fundamentals, valuation and news come from third-party market-data and news prov
 - Privacy policy: https://capitalcopilot.io/privacy-policy
 - Terms: https://capitalcopilot.io/terms-and-conditions
 - Docs: https://capitalcopilot.io/use-with-ai
-- Support: https://capitalcopilot.io/contact
+- Support and privacy questions: support@capitalcopilot.io, or https://capitalcopilot.io/contact
 
 Disconnect any time in your client's connector settings.
 
