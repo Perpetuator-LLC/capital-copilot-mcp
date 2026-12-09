@@ -28,7 +28,7 @@ Signed out, the endpoint answers `401` with an OAuth challenge. Your client open
 | Indicators | List the technical indicators available |
 | Articles and social posts | Draft blog articles and social posts for your own accounts. Publishing is opt-in and stays off unless you turn it on |
 | Podcasts | Read your podcast settings and recent episodes |
-| Account | Credits balance, who you are signed in as, a notification to your own email |
+| Account | Credits balance, who you are signed in as, a notification to your own email or verified phone |
 
 You stay in control:
 
